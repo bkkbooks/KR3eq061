@@ -1,0 +1,734 @@
+canonical_identifier: bkk:krp/KR3eq061/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3eq061/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 存粹醫話
+  identifiers:
+    krp: KR3eq061
+  tags:
+    kr-categories: KR3eq
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eq061.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3eq061_000-jc.yaml, hash: 'sha256:73e6655587a59e8a4298c5330517c87f0b57abdf875ef8573fa1c22cf25bfa24'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eq061_000-jc.markers.yaml, hash: 'sha256:d3428321c6cc14bdb3878b8c4c879ccb051263ae6172428e6a56a29945185b0e'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 196
+  label: 論內經標本中氣從化
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d3.h1s1
+    span:
+    - body
+    - 196
+    - 461
+  label: 虛火實火陰火說
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d4.h1s1
+    span:
+    - body
+    - 461
+    - 965
+  label: 生死繫於病家而不繫於醫家論
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d5.h1s1
+    span:
+    - body
+    - 965
+    - 1133
+  label: 論寒熱
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d6.h1s1
+    span:
+    - body
+    - 1133
+    - 1474
+  label: 醫貫治虛瘧方兼治久熱不退之經驗案
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d7.h1s1
+    span:
+    - body
+    - 1474
+    - 1937
+  label: 附桂八味湯治腎虛狂渴之經驗案
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d8.h1s1
+    span:
+    - body
+    - 1937
+    - 2149
+  label: 素心蘭治笑症
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d9.h1s1
+    span:
+    - body
+    - 2149
+    - 2462
+  label: 記韓君自述治乳岩方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d10.h1s1
+    span:
+    - body
+    - 2462
+    - 2570
+  label: 治淋良方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d11.h1s1
+    span:
+    - body
+    - 2570
+    - 2822
+  label: 答吳霞赤問口渴證
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d12.h1s1
+    span:
+    - body
+    - 2822
+    - 3030
+  label: 其二
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d13.h1s1
+    span:
+    - body
+    - 3030
+    - 3267
+  label: 血脫益氣辨
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d14.h1s1
+    span:
+    - body
+    - 3267
+    - 3426
+  label: 小兒服涼藥成癡辨
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d15.h1s1
+    span:
+    - body
+    - 3426
+    - 3529
+  label: 論外症有不可開割者
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d16.h1s1
+    span:
+    - body
+    - 3529
+    - 3559
+  label: 臨產交骨不開單方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d17.h1s1
+    span:
+    - body
+    - 3559
+    - 3586
+  label: 產後交骨開不復合單方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d18.h1s1
+    span:
+    - body
+    - 3586
+    - 3616
+  label: 產後產門不合單方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d19.h1s1
+    span:
+    - body
+    - 3616
+    - 3649
+  label: 產後脬損單方有小便淋漓之見證為辨
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d20.h1s1
+    span:
+    - body
+    - 3649
+    - 5094
+  label: 論微生物
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d21.h1s1
+    span:
+    - body
+    - 5094
+    - 5565
+  label: 病家不可不知醫
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d22.h1s1
+    span:
+    - body
+    - 5565
+    - 5703
+  label: 病家不可略知醫
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d23.h1s1
+    span:
+    - body
+    - 5703
+    - 6089
+  label: 神枕法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d24.h1s1
+    span:
+    - body
+    - 6089
+    - 6122
+  label: 預防煤氣熏蒸
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d25.h1s1
+    span:
+    - body
+    - 6122
+    - 6137
+  label: 預防感溫化火爍液
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d26.h1s1
+    span:
+    - body
+    - 6137
+    - 6315
+  label: 參朮乾葛皆能卻液而不能生津
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d27.h1s1
+    span:
+    - body
+    - 6315
+    - 6668
+  label: 腦髓腸胃胞宮為臟為腑辨
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d28.h1s1
+    span:
+    - body
+    - 6668
+    - 7306
+  label: 爛喉治法不同說
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d29.h1s1
+    span:
+    - body
+    - 7306
+    - 7633
+  label: 答陳滌塵問目昏視物紅白不一治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d30.h1s1
+    span:
+    - body
+    - 7633
+    - 8022
+  label: 答李明甫問頭痛且眩並腿軟治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d31.h1s1
+    span:
+    - body
+    - 8022
+    - 8340
+  label: 答楊燧熙問氣逆嘔吐治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d32.h1s1
+    span:
+    - body
+    - 8340
+    - 8900
+  label: 答虞井灶問兩腿痠楚不能行動治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d33.h1s1
+    span:
+    - body
+    - 8900
+    - 9609
+  label: 答月波問頭痛而重囟門高突治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d34.h1s1
+    span:
+    - body
+    - 9609
+    - 9994
+  label: 答王者輔問身如在舟申簸盪治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d35.h1s1
+    span:
+    - body
+    - 9994
+    - 10226
+  label: 答童北屏問雙目不明治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d36.h1s1
+    span:
+    - body
+    - 10226
+    - 10478
+  label: 答楊又生問卒然豪蔽口噤右肢瘛瘲治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d37.h1s1
+    span:
+    - body
+    - 10478
+    - 10702
+  label: 答楊紹球問獨聲嗽治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d38.h1s1
+    span:
+    - body
+    - 10702
+    - 11175
+  label: 答李福翁問嘔吐白泡痰涎或如魚凍治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d39.h1s1
+    span:
+    - body
+    - 11175
+    - 11492
+  label: 答徐鎮治問肛門出蟲治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d40.h1s1
+    span:
+    - body
+    - 11492
+    - 11880
+  label: 答洪濟湊問久痢下凍治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d41.h1s1
+    span:
+    - body
+    - 11880
+    - 12244
+  label: 答徐韻英問大姆指無力治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d42.h1s1
+    span:
+    - body
+    - 12244
+    - 12474
+  label: 答楊紹球問久嗽春夏加劇治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d43.h1s1
+    span:
+    - body
+    - 12474
+    - 12791
+  label: 答楊又生問婦女停經五載似有孕狀治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d44.h1s1
+    span:
+    - body
+    - 12791
+    - 13042
+  label: 答房權聲問五更腹痛治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d45.h1s1
+    span:
+    - body
+    - 13042
+    - 13552
+  label: 答鄒亮問心胸飽悶治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d46.h1s1
+    span:
+    - body
+    - 13552
+    - 13798
+  label: 答張雲房問寒熱夜愈日劇並眩暈心悸治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d47.h1s1
+    span:
+    - body
+    - 13798
+    - 14261
+  label: 答葉樹芝問失血後脅實肩重喘咳治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d48.h1s1
+    span:
+    - body
+    - 14261
+    - 14798
+  label: 答徐鎮治問臌脹病治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d49.h1s1
+    span:
+    - body
+    - 14798
+    - 14967
+  label: 徵求通函問答以研究病理
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d50.h1s1
+    span:
+    - body
+    - 14967
+    - 15442
+  label: 問病者請注意
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d51.h1s1
+    span:
+    - body
+    - 15442
+    - 15694
+  label: 產後不謹房事成癱
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d52.h1s1
+    span:
+    - body
+    - 15694
+    - 16231
+  label: 論北方治溫病
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d53.h1s1
+    span:
+    - body
+    - 16231
+    - 17119
+  label: 論瘧疾不宜概用柴胡
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d54.h1s1
+    span:
+    - body
+    - 17119
+    - 17547
+  label: 論神效七液丹
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d55.h1s1
+    span:
+    - body
+    - 17547
+    - 18430
+  label: 古方宜活用說
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d56.h1s1
+    span:
+    - body
+    - 18430
+    - 18682
+  label: 冬令忌按摩及習練導引等法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d57.h1s1
+    span:
+    - body
+    - 18682
+    - 18941
+  label: 內經胃氣乃厚本草黃連厚腸胃兩厚字合解
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d58.h1s1
+    span:
+    - body
+    - 18941
+    - 19170
+  label: 血症宜戒鹽咳嗽吐血症更須戒鹽
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d59.h1s1
+    span:
+    - body
+    - 19170
+    - 19584
+  label: 育兒者注意
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d60.h1s1
+    span:
+    - body
+    - 19584
+    - 20019
+  label: 答徐韻英問友人癡呆病理與治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d61.h1s1
+    span:
+    - body
+    - 20019
+    - 20294
+  label: 答朱業良問狂病愈後之變症治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d62.h1s1
+    span:
+    - body
+    - 20294
+    - 20553
+  label: 答陳蓮峰問病
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d63.h1s1
+    span:
+    - body
+    - 20553
+    - 21567
+  label: 答陳春輝問右半睛定指攣步艱並食下氣嗆治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d64.h1s1
+    span:
+    - body
+    - 21567
+    - 21795
+  label: 答張惠臣問手足指冷手汗多治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d65.h1s1
+    span:
+    - body
+    - 21795
+    - 22736
+  label: 答潘元秀問吐血症治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d66.h1s1
+    span:
+    - body
+    - 22736
+    - 23049
+  label: 答吳信卿問兩腿無力治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d67.h1s1
+    span:
+    - body
+    - 23049
+    - 23606
+  label: 答呂蟄安君問睪丸病
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d68.h1s1
+    span:
+    - body
+    - 23606
+    - 24067
+  label: 答承祺祥君問痰嗽寒熱症
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d69.h1s1
+    span:
+    - body
+    - 24067
+    - 24558
+  label: 答吳霞赤君問腿痛治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d70.h1s1
+    span:
+    - body
+    - 24558
+    - 25005
+  label: 答韋文實君問疹後發熱不退卒致不救之故
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d71.h1s1
+    span:
+    - body
+    - 25005
+    - 25510
+  label: 答樊於卿君問周身骨響劇則巔頂項背格格有聲
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq061_jc_000-d72.h1s1
+    span:
+    - body
+    - 25510
+    - 25733
+  label: 女界須知弁言
+  type: section
+  level: 1
+hash: sha256:2a44f154954fcf1db39f01019d5a1bc3305b92dfba4a38604020af13f9081de6
