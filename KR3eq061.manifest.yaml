@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eq061_000.yaml, hash: 'sha256:47f345edbead5a2cb2e5470c837e01fe5b6a26a6a6b121588210b77c111f036a'}
+  - {seq: 0, filename: KR3eq061_000.yaml, hash: 'sha256:73e6655587a59e8a4298c5330517c87f0b57abdf875ef8573fa1c22cf25bfa24'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eq061_000.markers.yaml, hash: 'sha256:a9b1b24d503b205553cf8007ecb506ec74cb8373aec4a8eb71afdcfca7ec8271'}
+  - {seq: 0, role: markers, filename: assets/KR3eq061_000.markers.yaml, hash: 'sha256:9f909b4ab292692c2551746505d9e3fb1534d5c539d30f35558c762f8ba937b2'}
 table_of_contents:
 - ref:
     seq: 0
@@ -731,7 +731,4 @@ table_of_contents:
   label: 女界須知弁言
   type: section
   level: 1
-hash: sha256:09e15119b5f3f2db39798c289a77b20cc27aeef839c14fb144090a7320010ea1
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:45a1bf569c6d7d44e140cda2e7c78dce42e41b1cfbe57a59ec5d3af7bb438759
