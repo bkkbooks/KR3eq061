@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3eq061/v1
 canonical_location: https://kanripo.org/bkk/KR3eq061/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 存粹醫話
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eq061_000.yaml, hash: 'sha256:73e6655587a59e8a4298c5330517c87f0b57abdf875ef8573fa1c22cf25bfa24'}
+  - {seq: 0, filename: KR3eq061_000.yaml, hash: 'sha256:eb3c403db27916440163fa2942c03e14f301091ea6572deb6f92f7863b232ec8'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eq061_000.markers.yaml, hash: 'sha256:9f909b4ab292692c2551746505d9e3fb1534d5c539d30f35558c762f8ba937b2'}
+  - {seq: 0, role: markers, filename: assets/KR3eq061_000.markers.yaml, hash: 'sha256:ae9517ed839a39388d1b5c102e4d88a2429841ad5ad5191501894761f5cda37d'}
 table_of_contents:
 - ref:
     seq: 0
@@ -731,4 +731,7 @@ table_of_contents:
   label: 女界須知弁言
   type: section
   level: 1
-hash: sha256:45a1bf569c6d7d44e140cda2e7c78dce42e41b1cfbe57a59ec5d3af7bb438759
+hash: sha256:c9b770a395641daa2e9af3b778a69d94ee84110cea342adad1ee956184fc19d2
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
