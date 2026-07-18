@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3eq061_000.yaml, hash: 'sha256:eb3c403db27916440163fa2942c03e14f301091ea6572deb6f92f7863b232ec8'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eq061_000.markers.yaml, hash: 'sha256:ae9517ed839a39388d1b5c102e4d88a2429841ad5ad5191501894761f5cda37d'}
+  - {seq: 0, role: markers, filename: assets/KR3eq061_000.markers.yaml, hash: 'sha256:2ad0274d039646802c88258e93e488b87be11b105980d99f0619dddcf58d6a2a'}
 table_of_contents:
 - ref:
     seq: 0
@@ -731,7 +731,7 @@ table_of_contents:
   label: 女界須知弁言
   type: section
   level: 1
-hash: sha256:c9b770a395641daa2e9af3b778a69d94ee84110cea342adad1ee956184fc19d2
+hash: sha256:d5bd31b1615d3d2a372871c83ae831c7c9c5c0acc9702c63916f3df36e9bf0e1
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3eq061_000-jc.yaml, hash: 'sha256:73e6655587a59e8a4298c5330517c87f0b57abdf875ef8573fa1c22cf25bfa24'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eq061_000-jc.markers.yaml, hash: 'sha256:d3428321c6cc14bdb3878b8c4c879ccb051263ae6172428e6a56a29945185b0e'}
+  - {seq: 0, role: markers, filename: assets/KR3eq061_000-jc.markers.yaml, hash: 'sha256:fd1c9e6a65db2568c4c3cd62c972568143f6c4a3ca2b150a812e38f887970bbb'}
 table_of_contents:
 - ref:
     seq: 0
@@ -731,4 +731,4 @@ table_of_contents:
   label: 女界須知弁言
   type: section
   level: 1
-hash: sha256:2a44f154954fcf1db39f01019d5a1bc3305b92dfba4a38604020af13f9081de6
+hash: sha256:1a9bf53b86deec2d0e3c5f91b3b2ff9c63ee50ef9138914d577a314528418689
